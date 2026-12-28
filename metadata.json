@@ -1,0 +1,7 @@
+{
+  "uuid": "app-menu-background@thewisex.local",
+  "name": "Applications Menu Background",
+  "description": "A refined navy and teal background for the GNOME Applications overview.",
+  "version": 2,
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"]
+}

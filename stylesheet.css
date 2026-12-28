@@ -1,0 +1,7 @@
+/* A polished, subdued backdrop for the Applications overview. */
+.app-menu-custom-background {
+    background-color: #07111f;
+    background-image: url("background.svg");
+    background-size: cover;
+    background-position: center;
+}
